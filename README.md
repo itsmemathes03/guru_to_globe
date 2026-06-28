@@ -90,21 +90,6 @@ Guru To Globe transforms from a simple student-tutor listing site into a **compr
 
 ---
 
-## Screenshots
-
-> _Replace the image paths below with actual screenshots of the application._
-
-| Dashboard | Profile |
-|:---------:|:-------:|
-| ![Dashboard](https://via.placeholder.com/600x400?text=Dashboard+Screenshot) | ![Profile](https://via.placeholder.com/600x400?text=Profile+Screenshot) |
-
-| Directory | Community |
-|:---------:|:---------:|
-| ![Directory](https://via.placeholder.com/600x400?text=Directory+Screenshot) | ![Community](https://via.placeholder.com/600x400?text=Community+Screenshot) |
-
-| Learning Hub | Admin Console |
-|:-----------:|:-------------:|
-| ![Learning](https://via.placeholder.com/600x400?text=Learning+Hub+Screenshot) | ![Admin](https://via.placeholder.com/600x400?text=Admin+Screenshot) |
 
 ---
 
